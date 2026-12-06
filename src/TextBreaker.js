@@ -148,6 +148,11 @@ class TextBreaker {
 
 		const text = fragments.map(fragment => fragment.text).join('');
 
+		// empty text has no inlines, so it does not take the height of a line
+		if (text === '') {
+			return [];
+		}
+
 		prepareBreaks(text, fragments);
 
 		const results = [];

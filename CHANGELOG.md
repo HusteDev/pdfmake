@@ -4,6 +4,7 @@
 
 - Switched Node.js and browser builds to Rolldown
 - Added a native Node.js ESM entry
+- Fixed empty text nodes and empty table cells taking the height of a full line (empty list entries keep their marker)
 
 ## 0.3.16 - 2026-12-04
 
