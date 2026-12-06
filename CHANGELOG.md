@@ -6,6 +6,12 @@
 - Added a native Node.js ESM entry
 - Fixed empty text nodes and empty table cells taking the height of a full line (empty list entries keep their marker)
 
+	Empty text (`''`, `{ text: '' }`, `{ text: null }`) no longer reserves a line. If you used it as a vertical spacer, use whitespace (`' '`) or a margin instead, eg:
+
+	```js
+	{ text: '', margin: [0, 0, 0, 14] }
+	```
+
 ## 0.3.16 - 2026-12-04
 
 - Added `pdfmake.setUrlResourceConcurrency(concurrency)` to limit concurrent URL resource downloads per document (default: `5`)
